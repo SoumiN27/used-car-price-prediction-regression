@@ -207,4 +207,4 @@ model training, evaluation, and prediction analysis.
 ## 👤 Author
 
 **Soumi Nath**\
-B.Tech, Indian Institute of Technology Guwahati
+M.Tech, Indian Institute of Technology Guwahati
