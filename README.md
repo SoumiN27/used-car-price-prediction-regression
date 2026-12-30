@@ -206,5 +206,5 @@ model training, evaluation, and prediction analysis.
 
 ## 👤 Author
 
-**Aditya Kumar Rawani**\
+**Soumi Nath**\
 B.Tech, Indian Institute of Technology Guwahati
